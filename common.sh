@@ -153,7 +153,7 @@ function run_frida() {
     fi;
 
     # start server
-    nohup "$MODPATH/files/$frida_server_filename" --listen "$ip:$port"
+    nohup "$MODPATH/files/$frida_server_filename" --listen "$ip:$port" > "$MODPATH/nohup.out" 2>&1
 
 
 }
